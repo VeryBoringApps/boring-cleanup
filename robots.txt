@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://veryboringapps.github.io/boring-cleanup/sitemap.xml

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Boring Cleanup</title>
+  <meta name="description" content="Boring Cleanup collects no personal data, photos, or analytics. Everything runs 100% locally on your iPhone.">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://veryboringapps.github.io/boring-cleanup/privacy.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Boring Cleanup">
+  <meta property="og:title" content="Privacy Policy · Boring Cleanup">
+  <meta property="og:description" content="Data Not Collected. Boring Cleanup runs 100% on-device with zero servers, trackers, or ads.">
+  <meta property="og:url" content="https://veryboringapps.github.io/boring-cleanup/privacy.html">
+  <meta property="og:image" content="https://veryboringapps.github.io/boring-cleanup/assets/AppIcon-Light.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/png" href="assets/AppIcon-Light.png">
+  <link rel="apple-touch-icon" href="assets/AppIcon-Light.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <picture>
+          <source srcset="assets/AppIcon-Dark.png" media="(prefers-color-scheme: dark)">
+          <img class="brand-icon" src="assets/AppIcon-Light.png" alt="Boring Cleanup app icon" width="28" height="28">
+        </picture>
+        <span>Boring Cleanup</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="index.html">Overview</a>
+        <a class="active" href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap-reading">
+    <section class="page-head">
+      <h1>Privacy policy</h1>
+      <p class="page-meta">Effective December 2026 · Boring Cleanup for iOS</p>
+    </section>
+
+    <article class="prose">
+      <div class="tldr-grid">
+        <div class="tldr-item">
+          <strong>Photos uploaded</strong>
+          <span>None. All scanning stays on your iPhone.</span>
+        </div>
+        <div class="tldr-item">
+          <strong>Analytics and ads</strong>
+          <span>None. No third-party SDKs or trackers.</span>
+        </div>
+        <div class="tldr-item">
+          <strong>Account required</strong>
+          <span>No login, email, or cloud profile.</span>
+        </div>
+        <div class="tldr-item">
+          <strong>Offline support</strong>
+          <span>Works completely in Airplane Mode.</span>
+        </div>
+      </div>
+
+      <h2>1. Data we collect</h2>
+      <p><strong class="em-no">None.</strong> Boring Cleanup does not collect, store, transmit, sell, or share personal data, photos, videos, metadata, or usage analytics. There are <em>no servers</em> behind this app.</p>
+
+      <h2>2. Photo library access</h2>
+      <p>Boring Cleanup uses Apple's <strong>PhotoKit</strong> framework to read and organize photos on your device. Duplicate hashing, similarity grouping, photo quality checks, <strong>6-language OCR</strong> for receipts, trip grouping, and video or photo compression all run <em>locally</em> using Apple's native frameworks.</p>
+      <p>Performance caches (file sizes, similarity fingerprints, and your Review Queue decisions) live inside your iPhone's private app container. You can wipe them anytime under <strong>Settings &rarr; Data &amp; Caches</strong>.</p>
+
+      <h2>3. Face ID and Hidden Vault</h2>
+      <p>When you open the <strong>Hidden Vault</strong>, iOS handles Face ID, Touch ID, or passcode verification through Apple's LocalAuthentication framework. Boring Cleanup <em>never</em> sees or stores biometric data. Hidden Vault decisions are kept in a separate, file-protected local database.</p>
+
+      <h2>4. Widgets and reminders</h2>
+      <p>Home Screen and Lock Screen widgets read summary counts shared locally via your device's App Group container. Hidden photos are <strong class="em-no">never</strong> included in widgets. Cleanup Reminders are <em>opt-in</em> and scheduled locally on your iPhone through Apple's UserNotifications framework.</p>
+
+      <h2>5. Purchases and Family Sharing</h2>
+      <p>Monthly, Annual, and Lifetime Pro purchases are handled directly by Apple through <strong>StoreKit 2</strong>. Boring Cleanup does not receive or store payment details, billing addresses, or Apple Account credentials.</p>
+
+      <h2>6. Children's privacy</h2>
+      <p>Because Boring Cleanup collects no personal information from anyone, it does not knowingly collect personal information from children under 13 (or the applicable age in your region).</p>
+
+      <h2>7. Updates and contact</h2>
+      <p>If this policy changes, the updated version will be posted here with a new effective date. If you have questions, visit our <a href="support.html">support page</a> or open an issue on <a href="https://github.com/VeryBoringApps/boring-cleanup/issues">GitHub</a>.</p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap footer-inner">
+      <span>VeryBoringApps</span>
+      <div class="footer-links">
+        <a href="index.html">Overview</a>
+        <a href="privacy.html">Privacy</a>
+        <a href="support.html">Support</a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/">Terms of use (Apple EULA)</a>
+        <a href="https://github.com/VeryBoringApps/boring-cleanup/issues">GitHub issues</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
