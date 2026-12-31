@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>iPhone 4K Video Storage Calculator · Boring Cleanup</title>
+  <meta name="description" content="Estimate how many gigabytes you can save by converting existing 4K iPhone videos to 1080p. Runs 100% locally in your browser with zero uploads or tracking.">
+  <meta name="robots" content="index, follow">
+  <meta name="apple-itunes-app" content="app-id=6852158450">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://cleanup.veryboring.app/tools/video-storage-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Boring Cleanup">
+  <meta property="og:title" content="iPhone 4K Video Storage Calculator · Boring Cleanup">
+  <meta property="og:description" content="See how much iPhone storage you can reclaim by shrinking existing 4K videos to 1080p without deleting memories.">
+  <meta property="og:url" content="https://cleanup.veryboring.app/tools/video-storage-calculator/">
+  <meta property="og:image" content="https://cleanup.veryboring.app/assets/AppIcon-Light.png">
+  <link rel="icon" type="image/png" href="../../assets/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="../../assets/AppIcon-Light.png?v=2">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .calc-card {
+      border: 1px solid var(--border, rgba(128, 128, 128, 0.22));
+      border-radius: 18px;
+      padding: 24px;
+      margin: 24px 0 32px;
+      background: var(--surface, rgba(128, 128, 128, 0.05));
+    }
+    .calc-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .calc-field label {
+      display: block;
+      font-size: 0.9rem;
+      font-weight: 600;
+      margin-bottom: 6px;
+    }
+    .calc-field input,
+    .calc-field select {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--border, rgba(128, 128, 128, 0.3));
+      background: var(--bg, transparent);
+      color: inherit;
+      font: inherit;
+      box-sizing: border-box;
+    }
+    .calc-results {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+      margin-top: 20px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border, rgba(128, 128, 128, 0.2));
+    }
+    .calc-stat {
+      padding: 14px;
+      border-radius: 12px;
+      background: rgba(128, 128, 128, 0.08);
+    }
+    .calc-stat-accent {
+      background: rgba(244, 111, 37, 0.14);
+      border: 1px solid rgba(244, 111, 37, 0.35);
+    }
+    .calc-stat small {
+      display: block;
+      font-size: 0.8rem;
+      opacity: 0.78;
+      margin-bottom: 4px;
+    }
+    .calc-stat strong {
+      font-size: 1.45rem;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: -0.02em;
+    }
+    .calc-cta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 24px;
+      border-radius: 16px;
+      border: 1px solid var(--border, rgba(128, 128, 128, 0.22));
+      margin-top: 28px;
+    }
+    .calc-btn {
+      display: inline-block;
+      padding: 11px 20px;
+      border-radius: 999px;
+      background: #f46f25;
+      color: #ffffff !important;
+      font-weight: 700;
+      text-decoration: none;
+    }
+    .calc-note {
+      font-size: 0.86rem;
+      opacity: 0.75;
+      margin-top: 12px;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebApplication",
+    "name": "iPhone 4K Video Storage Calculator",
+    "url": "https://cleanup.veryboring.app/tools/video-storage-calculator/",
+    "applicationCategory": "UtilitiesApplication",
+    "operatingSystem": "Any",
+    "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <picture>
+          <source srcset="../../assets/AppIcon-Dark.png" media="(prefers-color-scheme: dark)">
+          <img class="brand-icon" src="../../assets/AppIcon-Light.png" alt="Boring Cleanup app icon" width="28" height="28">
+        </picture>
+        <span>Boring Cleanup</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="../../index.html">Overview</a>
+        <a class="active" href="../../guides/index.html">Guides</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap-reading">
+    <section class="page-head">
+      <h1>iPhone 4K video storage calculator</h1>
+      <p class="page-meta">Estimate how much space you can reclaim by shrinking existing 4K videos to 1080p. Runs locally in your browser with zero uploads.</p>
+    </section>
+
+    <article class="prose">
+      <div class="calc-card" role="region" aria-label="Video storage calculator">
+        <div class="calc-grid">
+          <div class="calc-field">
+            <label for="mode">Calculate from</label>
+            <select id="mode">
+              <option value="minutes" selected>Total video minutes</option>
+              <option value="gb">Known video storage (GB)</option>
+            </select>
+          </div>
+          <div class="calc-field" id="minutesWrap">
+            <label for="minutes">Total duration (minutes)</label>
+            <input id="minutes" type="number" min="1" max="10000" step="1" value="60">
+          </div>
+          <div class="calc-field" id="gbWrap" hidden>
+            <label for="knownGb">Current video storage (GB)</label>
+            <input id="knownGb" type="number" min="0.5" max="2000" step="0.5" value="20">
+          </div>
+          <div class="calc-field">
+            <label for="sourcePreset">Original recording format</label>
+            <select id="sourcePreset">
+              <option value="400">4K at 60 fps (HEVC, ~400 MB/min)</option>
+              <option value="170" selected>4K at 30 fps (HEVC, ~170 MB/min)</option>
+              <option value="135">4K at 24 fps (HEVC, ~135 MB/min)</option>
+              <option value="90">1080p at 60 fps (HEVC, ~90 MB/min)</option>
+            </select>
+          </div>
+          <div class="calc-field">
+            <label for="targetPreset">Compressed target</label>
+            <select id="targetPreset">
+              <option value="45" selected>1080p Balanced (~45 MB/min)</option>
+              <option value="30">1080p Compact (~30 MB/min)</option>
+              <option value="18">720p Compact (~18 MB/min)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="calc-results" aria-live="polite">
+          <div class="calc-stat">
+            <small>Original size</small>
+            <strong id="outOrig">10.2 GB</strong>
+          </div>
+          <div class="calc-stat">
+            <small>Estimated compressed size</small>
+            <strong id="outNew">2.7 GB</strong>
+          </div>
+          <div class="calc-stat calc-stat-accent">
+            <small>Estimated space saved</small>
+            <strong id="outSaved">7.5 GB (74%)</strong>
+          </div>
+          <div class="calc-stat">
+            <small>Extra 4K 30 fps time gained</small>
+            <strong id="outGain">+44 min</strong>
+          </div>
+        </div>
+
+        <p class="calc-note">
+          Estimates use Apple's published HEVC iPhone camera bitrates. Actual file sizes vary with motion, lighting, and HDR content.
+        </p>
+      </div>
+
+      <h2>Why existing 4K videos fill an iPhone so fast</h2>
+      <p>
+        Changing <strong>Settings &gt; Camera &gt; Record Video</strong> only applies to future recordings. Videos already in your Photos library keep their original 4K bitrate. A single hour of 4K at 60 fps takes roughly 24 GB, which is more than thousands of standard HEIC photos.
+      </p>
+      <p>
+        For step-by-step instructions on shrinking videos already on your phone (including free built-in Apple methods and how to check dates, GPS locations, and albums), read our full guide:
+        <a href="../../guides/compress-4k-iphone-video/">How to convert existing 4K iPhone videos to 1080p</a>.
+      </p>
+
+      <div class="calc-cta">
+        <div>
+          <strong>Want real numbers for the videos on your iPhone?</strong><br>
+          <span>Boring Cleanup sorts your largest videos offline, lets you compare before replacing, and preserves original dates, locations, and albums.</span>
+        </div>
+        <a class="calc-btn" href="https://apps.apple.com/app/id6852158450?pt=130073204&amp;ct=web_tools&amp;mt=8" rel="noopener">Get Boring Cleanup</a>
+      </div>
+    </article>
+  </main>
+
+  <script>
+    (function () {
+      const modeEl = document.getElementById("mode");
+      const minWrap = document.getElementById("minutesWrap");
+      const gbWrap = document.getElementById("gbWrap");
+      const minEl = document.getElementById("minutes");
+      const gbEl = document.getElementById("knownGb");
+      const srcEl = document.getElementById("sourcePreset");
+      const tgtEl = document.getElementById("targetPreset");
+
+      const outOrig = document.getElementById("outOrig");
+      const outNew = document.getElementById("outNew");
+      const outSaved = document.getElementById("outSaved");
+      const outGain = document.getElementById("outGain");
+
+      function fmtSize(mb) {
+        if (mb >= 1000) return (mb / 1000).toFixed(1) + " GB";
+        return Math.round(mb) + " MB";
+      }
+
+      function update() {
+        const isMin = modeEl.value === "minutes";
+        minWrap.hidden = !isMin;
+        gbWrap.hidden = isMin;
+
+        const srcMbPerMin = Number(srcEl.value) || 170;
+        const tgtMbPerMin = Number(tgtEl.value) || 45;
+
+        let origMb = 0;
+        let mins = 0;
+        if (isMin) {
+          mins = Math.max(0, Number(minEl.value) || 0);
+          origMb = mins * srcMbPerMin;
+        } else {
+          const gb = Math.max(0, Number(gbEl.value) || 0);
+          origMb = gb * 1000;
+          mins = origMb / srcMbPerMin;
+        }
+
+        const newMb = Math.min(origMb, mins * tgtMbPerMin);
+        const savedMb = Math.max(0, origMb - newMb);
+        const pct = origMb > 0 ? Math.round((savedMb / origMb) * 100) : 0;
+        const extra4k30Min = Math.round(savedMb / 170);
+
+        outOrig.textContent = fmtSize(origMb);
+        outNew.textContent = fmtSize(newMb);
+        outSaved.textContent = fmtSize(savedMb) + " (" + pct + "%)";
+        outGain.textContent = "+" + extra4k30Min + " min";
+      }
+
+      [modeEl, minEl, gbEl, srcEl, tgtEl].forEach(function (el) {
+        el.addEventListener("input", update);
+        el.addEventListener("change", update);
+      });
+      update();
+    })();
+  </script>
+</body>
+</html>

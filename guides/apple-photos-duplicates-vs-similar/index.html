@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Why Apple Photos Duplicates Misses Similar Photos &amp; Bursts · Boring Cleanup</title>
+  <meta name="description" content="Apple Photos only merges exact duplicate files. Learn why near-duplicates, bursts, and 12 shots of the same sunset stay behind, and how to pick the sharpest shot offline.">
+  <meta name="robots" content="index, follow">
+  <meta name="apple-itunes-app" content="app-id=6852158450">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://cleanup.veryboring.app/guides/apple-photos-duplicates-vs-similar/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Boring Cleanup">
+  <meta property="og:title" content="Why Apple Photos Duplicates Misses Similar Photos">
+  <meta property="og:description" content="Exact duplicates vs near-duplicate shots: how Apple Photos works and how to clean burst-style photo stacks safely on iPhone.">
+  <meta property="og:url" content="https://cleanup.veryboring.app/guides/apple-photos-duplicates-vs-similar/">
+  <meta property="og:image" content="https://cleanup.veryboring.app/assets/AppIcon-Light.png">
+  <link rel="icon" type="image/png" href="../../assets/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="../../assets/AppIcon-Light.png?v=2">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .guide-table { width: 100%; border-collapse: collapse; margin: 20px 0 28px; font-size: 0.94rem; }
+    .guide-table th, .guide-table td { text-align: left; padding: 11px 12px; border-bottom: 1px solid var(--border, rgba(128,128,128,0.22)); }
+    .guide-box { padding: 18px 22px; border-radius: 14px; border: 1px solid var(--border, rgba(128,128,128,0.22)); background: rgba(128,128,128,0.05); margin: 22px 0; }
+    .guide-cta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding: 22px 24px; border-radius: 16px; border: 1px solid rgba(244,111,37,0.35); background: rgba(244,111,37,0.08); margin: 28px 0; }
+    .guide-btn { display: inline-block; padding: 11px 22px; border-radius: 999px; background: #f46f25; color: #ffffff !important; font-weight: 700; text-decoration: none; }
+    .related-links { margin-top: 32px; padding-top: 20px; border-top: 1px solid var(--border, rgba(128,128,128,0.22)); }
+    .related-links ul { padding-left: 20px; }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Why Apple Photos Duplicates Misses Similar Photos and Bursts",
+        "datePublished": "2026-12-31",
+        "dateModified": "2026-12-31",
+        "author": { "@type": "Organization", "name": "VeryBoringApps", "url": "https://veryboring.app/" },
+        "publisher": { "@type": "Organization", "name": "VeryBoringApps", "url": "https://veryboring.app/" },
+        "mainEntityOfPage": "https://cleanup.veryboring.app/guides/apple-photos-duplicates-vs-similar/"
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Boring Cleanup", "item": "https://cleanup.veryboring.app/" },
+          { "@type": "ListItem", "position": 2, "name": "Guides", "item": "https://cleanup.veryboring.app/guides/" },
+          { "@type": "ListItem", "position": 3, "name": "Apple Photos Duplicates vs Similar Photos" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why is the Duplicates album empty even though I have 15 photos of the same moment?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Apple Photos Duplicates only matches identical or near-identical copies of the same file. Separate shutter taps taken one second apart are treated as distinct photos, so they never appear in Apple's Duplicates album." }
+          },
+          {
+            "@type": "Question",
+            "name": "How can I clean similar photos on iPhone without uploading my library?",
+            "acceptedAnswer": { "@type": "Answer", "text": "You can review them manually by day in Apple Photos or use an on-device app like Boring Cleanup that groups visually similar photos and videos locally, highlights the sharpest open-eye shot, and stages extras in a confirmation queue." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <picture>
+          <source srcset="../../assets/AppIcon-Dark.png" media="(prefers-color-scheme: dark)">
+          <img class="brand-icon" src="../../assets/AppIcon-Light.png" alt="Boring Cleanup app icon" width="28" height="28">
+        </picture>
+        <span>Boring Cleanup</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="../../index.html">Overview</a>
+        <a class="active" href="../index.html">Guides</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap-reading">
+    <section class="page-head">
+      <h1>Why Apple Photos Duplicates misses similar photos</h1>
+      <p class="page-meta">Updated December 2026 · iOS 18 and later · <a href="../index.html">All guides</a></p>
+    </section>
+
+    <article class="prose">
+      <p>
+        If your iPhone camera roll has 12 nearly identical photos of your dog, dinner, or a sunset, you might open <strong>Photos &gt; Utilities &gt; Duplicates</strong> and see almost nothing there. That is not a bug. Apple's built-in Duplicates album is designed only for exact or re-saved copies of the same image.
+      </p>
+      <p>
+        Whenever you tap the shutter button five times in a row hoping one shot is sharp and nobody blinked, iOS saves five completely separate files. Those near-duplicates make up the majority of wasted photo storage on most iPhones.
+      </p>
+
+      <h2>Exact duplicates vs. similar shots</h2>
+      <table class="guide-table">
+        <thead>
+          <tr>
+            <th>Photo Type</th>
+            <th>Apple Photos Duplicates</th>
+            <th>Boring Cleanup (On-Device)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Exact duplicate files (saved twice)</td>
+            <td>Yes (merges automatically)</td>
+            <td>Yes (free forever, preserves albums &amp; Favorites)</td>
+          </tr>
+          <tr>
+            <td>10 separate taps of the same pose</td>
+            <td>No</td>
+            <td>Yes (Similar Media groups + Best shot highlight)</td>
+          </tr>
+          <tr>
+            <td>Side-by-side zoom comparison</td>
+            <td>No</td>
+            <td>Yes (synchronized dual zoom)</td>
+          </tr>
+          <tr>
+            <td>Blurry shots &amp; closed-eye blinks</td>
+            <td>No</td>
+            <td>Yes (Photo Quality filter)</td>
+          </tr>
+          <tr>
+            <td>Runs 100% offline (Airplane Mode)</td>
+            <td>Yes</td>
+            <td>Yes, zero cloud uploads</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Option 1: Free built-in Apple Photos cleanup</h2>
+      <ol>
+        <li>First clear true duplicates under <strong>Photos &gt; Utilities &gt; Duplicates &gt; Merge</strong>.</li>
+        <li>Next open <strong>Media Types &gt; Bursts</strong>, tap <strong>Select</strong> on each burst, pick the best frame, and delete the unused frames.</li>
+        <li>For separate shutter taps (non-burst similar shots), scroll day by day in Recents and manually compare and delete extras.</li>
+      </ol>
+
+      <div class="guide-box">
+        <strong>Tip for safer cleaning:</strong> Never rely on an app that auto-selects and deletes photos on one tap. Always start with zero items selected and review your staged deletions in one place before moving them to Recently Deleted.
+      </div>
+
+      <h2>Option 2: Group similar photos &amp; compare side by side offline</h2>
+      <p>
+        Boring Cleanup analyzes your library strictly on your iPhone, groups near-duplicate photos and videos together, suggests the sharpest open-eye frame as <strong>Best</strong>, lets you zoom two shots side by side, and stages only the extras you choose in <strong>Safe Queue</strong>.
+      </p>
+
+      <div class="guide-cta">
+        <div>
+          <strong>Tired of 15 shots of every moment?</strong><br>
+          <span>Compare similar photos side by side, keep the sharpest shot, and clear the rest completely offline.</span>
+        </div>
+        <a class="guide-btn" href="https://apps.apple.com/app/id6852158450?pt=130073204&amp;ct=web_similar&amp;mt=8" rel="noopener">Download on App Store</a>
+      </div>
+
+      <section class="related-links">
+        <h3>Related iPhone storage guides</h3>
+        <ul>
+          <li><a href="../compress-4k-iphone-video/">How to convert existing 4K iPhone videos to 1080p</a></li>
+          <li><a href="../batch-convert-live-photos-to-stills/">How to batch convert Live Photos to stills</a></li>
+          <li><a href="../find-largest-iphone-videos/">How to find the largest videos on iPhone</a></li>
+          <li><a href="../../compare/iphone-photo-cleaner-one-time-purchase/">Offline iPhone photo cleaner with one-time purchase</a></li>
+        </ul>
+      </section>
+    </article>
+  </main>
+</body>
+</html>

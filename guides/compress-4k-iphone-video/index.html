@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Convert Existing 4K iPhone Videos to 1080p (Keep Date &amp; Location) · Boring Cleanup</title>
+  <meta name="description" content="Compare free Apple methods and on-device batch compression to shrink existing 4K iPhone videos to 1080p without losing capture dates, GPS locations, or albums.">
+  <meta name="robots" content="index, follow">
+  <meta name="apple-itunes-app" content="app-id=6852158450">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://cleanup.veryboring.app/guides/compress-4k-iphone-video/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Boring Cleanup">
+  <meta property="og:title" content="How to Convert Existing 4K iPhone Videos to 1080p Without Losing Dates">
+  <meta property="og:description" content="Changing Camera settings only affects future videos. Here is how to shrink existing 4K iPhone videos safely while checking dates, GPS, and albums.">
+  <meta property="og:url" content="https://cleanup.veryboring.app/guides/compress-4k-iphone-video/">
+  <meta property="og:image" content="https://cleanup.veryboring.app/assets/AppIcon-Light.png">
+  <link rel="icon" type="image/png" href="../../assets/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="../../assets/AppIcon-Light.png?v=2">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 28px;
+      font-size: 0.94rem;
+    }
+    .guide-table th,
+    .guide-table td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border, rgba(128, 128, 128, 0.22));
+    }
+    .guide-table th {
+      font-weight: 700;
+    }
+    .guide-box {
+      padding: 18px 22px;
+      border-radius: 14px;
+      border: 1px solid var(--border, rgba(128, 128, 128, 0.22));
+      background: rgba(128, 128, 128, 0.05);
+      margin: 22px 0;
+    }
+    .guide-cta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 24px;
+      border-radius: 16px;
+      border: 1px solid rgba(244, 111, 37, 0.35);
+      background: rgba(244, 111, 37, 0.08);
+      margin: 28px 0;
+    }
+    .guide-btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: #f46f25;
+      color: #ffffff !important;
+      font-weight: 700;
+      text-decoration: none;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Convert Existing 4K iPhone Videos to 1080p Without Losing Dates or Locations",
+    "datePublished": "2026-12-29",
+    "dateModified": "2026-12-29",
+    "author": { "@type": "Organization", "name": "VeryBoringApps", "url": "https://veryboring.app/" },
+    "publisher": { "@type": "Organization", "name": "VeryBoringApps", "url": "https://veryboring.app/" },
+    "mainEntityOfPage": "https://cleanup.veryboring.app/guides/compress-4k-iphone-video/"
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <picture>
+          <source srcset="../../assets/AppIcon-Dark.png" media="(prefers-color-scheme: dark)">
+          <img class="brand-icon" src="../../assets/AppIcon-Light.png" alt="Boring Cleanup app icon" width="28" height="28">
+        </picture>
+        <span>Boring Cleanup</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="../../index.html">Overview</a>
+        <a class="active" href="../index.html">Guides</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap-reading">
+    <section class="page-head">
+      <h1>How to convert existing 4K iPhone videos to 1080p</h1>
+      <p class="page-meta">Updated December 2026 · Works on iOS 18 and later · <a href="../../tools/video-storage-calculator/">Estimate your savings</a></p>
+    </section>
+
+    <article class="prose">
+      <p>
+        Changing <strong>Settings &gt; Camera &gt; Record Video</strong> only changes future recordings. Any 4K clips already sitting in your Photos library stay at full 4K size (roughly 170 MB per minute at 30 fps, or 400 MB per minute at 60 fps).
+      </p>
+      <p>
+        To shrink videos you have already recorded without deleting memories, you have two clean options: Apple's free built-in <strong>Shortcuts / iMovie</strong> workflow for a handful of clips, or an <strong>on-device batch compressor</strong> when you have dozens or hundreds of videos to shrink while preserving original dates, GPS locations, and albums.
+      </p>
+
+      <h2>Option 1: Free built-in Apple method (best for 1 to 5 videos)</h2>
+      <p>You do not need any third-party app to shrink a few clips:</p>
+      <ol>
+        <li>Open Apple's <strong>Shortcuts</strong> app and tap <strong>+</strong> to create a new shortcut.</li>
+        <li>Add the action <strong>Select Photos</strong> (turn on <em>Include Videos</em>).</li>
+        <li>Add the action <strong>Encode Media</strong>, tap the arrow, and choose <strong>1080p</strong> (with HEVC enabled for smaller files).</li>
+        <li>Add <strong>Save to Photo Album</strong> (Recents) and run the shortcut.</li>
+        <li>Open the newly saved video in Photos, swipe up to check its <strong>date, location, and quality</strong>, then delete the original 4K copy and empty <strong>Recently Deleted</strong>.</li>
+      </ol>
+
+      <div class="guide-box">
+        <strong>Watch out before deleting originals:</strong> Re-encoding through Shortcuts or iMovie can stamp the exported file with <em>today's date</em>, drop GPS map pins, or leave the clip out of your custom albums. Always swipe up on the new copy in Photos to verify metadata before removing the original.
+      </div>
+
+      <h2>Option 2: Batch compress offline while keeping dates, GPS, and albums</h2>
+      <p>
+        If your library has years of 4K videos, manually exporting and re-filing each one into albums takes hours. An on-device compressor that uses Apple's hardware VideoToolbox encoder streams videos directly on your iPhone without uploading anything to a server.
+      </p>
+
+      <table class="guide-table">
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>Shortcuts / iMovie (Free)</th>
+            <th>Boring Cleanup (On-Device)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Runs locally without cloud uploads</td>
+            <td>Yes</td>
+            <td>Yes (works in Airplane Mode for local files)</td>
+          </tr>
+          <tr>
+            <td>Sorts largest videos first</td>
+            <td>No</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Preserves capture date &amp; GPS location</td>
+            <td>Often resets to today</td>
+            <td>Yes, copied automatically</td>
+          </tr>
+          <tr>
+            <td>Preserves custom albums &amp; Favorites</td>
+            <td>No</td>
+            <td>Yes, copied automatically</td>
+          </tr>
+          <tr>
+            <td>Preview before removing original</td>
+            <td>Manual check</td>
+            <td>Built-in comparison + Safe Queue</td>
+          </tr>
+          <tr>
+            <td>No-growth guard</td>
+            <td>No</td>
+            <td>Blocks replacing if compressed file is larger</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="guide-cta">
+        <div>
+          <strong>Have dozens of large 4K videos?</strong><br>
+          <span>Boring Cleanup finds your biggest clips, shrinks them on-device, preserves dates, GPS, and albums, and stages originals in Safe Queue so nothing deletes until you confirm.</span>
+        </div>
+        <a class="guide-btn" href="https://apps.apple.com/app/id6852158450?pt=130073204&amp;ct=web_video&amp;mt=8" rel="noopener">Download on App Store</a>
+      </div>
+
+      <h2>Important things to know before compressing</h2>
+      <ul>
+        <li><strong>Storage frees up after emptying Recently Deleted:</strong> When you remove an original 4K video in Photos (or confirm deletion in Boring Cleanup's Safe Queue), iOS moves it to <em>Recently Deleted</em> for 30 days. Empty <em>Recently Deleted</em> once you are happy with the 1080p copy to reclaim space immediately.</li>
+        <li><strong>iCloud Photos originals:</strong> Processing happens on your iPhone. If an original video is stored only in iCloud (Optimize iPhone Storage), iOS must download it before compressing.</li>
+        <li><strong>1080p vs 4K on a phone screen:</strong> 1080p has lower pixel resolution than 4K if you zoom in deeply on a large 4K TV, so keep full 4K originals for once-in-a-lifetime clips and shrink everyday long videos first.</li>
+      </ul>
+
+      <h2>Related tool</h2>
+      <p>
+        Not sure how much space your videos could free? Try our free local
+        <a href="../../tools/video-storage-calculator/">iPhone 4K Video Storage Calculator</a>.
+      </p>
+    </article>
+  </main>
+</body>
+</html>

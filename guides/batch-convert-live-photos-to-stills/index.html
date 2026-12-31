@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Batch Convert Live Photos to Stills on iPhone (Free Storage) · Boring Cleanup</title>
+  <meta name="description" content="Turning off Live Photos in Camera settings only affects future shots. Learn how to batch convert existing iPhone Live Photos to still images without re-encoding or losing dates, GPS, or albums.">
+  <meta name="robots" content="index, follow">
+  <meta name="apple-itunes-app" content="app-id=6852158450">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://cleanup.veryboring.app/guides/batch-convert-live-photos-to-stills/">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Boring Cleanup">
+  <meta property="og:title" content="How to Batch Convert Existing iPhone Live Photos to Stills">
+  <meta property="og:description" content="Why toggling Live off in Apple Photos does not free space, how Apple's built-in Duplicate as Still Photo works, and how to batch convert hundreds of Live Photos offline.">
+  <meta property="og:url" content="https://cleanup.veryboring.app/guides/batch-convert-live-photos-to-stills/">
+  <meta property="og:image" content="https://cleanup.veryboring.app/assets/AppIcon-Light.png">
+  <link rel="icon" type="image/png" href="../../assets/favicon.png?v=2">
+  <link rel="apple-touch-icon" href="../../assets/AppIcon-Light.png?v=2">
+  <link rel="stylesheet" href="../../style.css">
+  <style>
+    .guide-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0 28px;
+      font-size: 0.94rem;
+    }
+    .guide-table th,
+    .guide-table td {
+      text-align: left;
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border, rgba(128, 128, 128, 0.22));
+    }
+    .guide-table th {
+      font-weight: 700;
+    }
+    .guide-box {
+      padding: 18px 22px;
+      border-radius: 14px;
+      border: 1px solid var(--border, rgba(128, 128, 128, 0.22));
+      background: rgba(128, 128, 128, 0.05);
+      margin: 22px 0;
+    }
+    .guide-cta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 24px;
+      border-radius: 16px;
+      border: 1px solid rgba(244, 111, 37, 0.35);
+      background: rgba(244, 111, 37, 0.08);
+      margin: 28px 0;
+    }
+    .guide-btn {
+      display: inline-block;
+      padding: 11px 22px;
+      border-radius: 999px;
+      background: #f46f25;
+      color: #ffffff !important;
+      font-weight: 700;
+      text-decoration: none;
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "How to Batch Convert Existing Live Photos to Stills on iPhone",
+    "datePublished": "2026-12-31",
+    "dateModified": "2026-12-31",
+    "author": { "@type": "Organization", "name": "VeryBoringApps", "url": "https://veryboring.app/" },
+    "publisher": { "@type": "Organization", "name": "VeryBoringApps", "url": "https://veryboring.app/" },
+    "mainEntityOfPage": "https://cleanup.veryboring.app/guides/batch-convert-live-photos-to-stills/"
+  }
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../../index.html">
+        <picture>
+          <source srcset="../../assets/AppIcon-Dark.png" media="(prefers-color-scheme: dark)">
+          <img class="brand-icon" src="../../assets/AppIcon-Light.png" alt="Boring Cleanup app icon" width="28" height="28">
+        </picture>
+        <span>Boring Cleanup</span>
+      </a>
+      <nav aria-label="Primary">
+        <a href="../../index.html">Overview</a>
+        <a class="active" href="../index.html">Guides</a>
+        <a href="../../privacy.html">Privacy</a>
+        <a href="../../support.html">Support</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap-reading">
+    <section class="page-head">
+      <h1>How to batch convert Live Photos to stills on iPhone</h1>
+      <p class="page-meta">Updated December 2026 · Works on iOS 18 and later · <a href="../compress-4k-iphone-video/">4K video guide</a></p>
+    </section>
+
+    <article class="prose">
+      <p>
+        Every Live Photo on iPhone saves two files behind the scenes: the full-resolution still photo (HEIC or JPEG) plus a hidden 3-second MOV video with audio (1.5 seconds before and 1.5 seconds after you press the shutter). Across a few thousand photos, those paired motion clips quietly take up several gigabytes.
+      </p>
+      <p>
+        Turning off Live Photos in the Camera app only stops future shots. And tapping <strong>Live &gt; Off</strong> on an existing photo in Apple Photos does <strong>not</strong> free any storage, because iOS keeps the hidden 3-second video attached so you can turn Live back on later.
+      </p>
+
+      <h2>Option 1: Free built-in Apple Photos method (best for 1 to 15 photos)</h2>
+      <p>Apple Photos includes a built-in way to extract a true still copy without third-party apps:</p>
+      <ol>
+        <li>Open <strong>Photos</strong> and go to <strong>Media Types &gt; Live Photos</strong>.</li>
+        <li>Tap <strong>Select</strong> and choose the Live Photos you want to convert.</li>
+        <li>Tap the <strong>More (...)</strong> button in the bottom corner and choose <strong>Duplicate &gt; Duplicate as Still Photo</strong>.</li>
+        <li>Confirm the new still copies look right, then manually select the original Live Photos, delete them, and empty <strong>Recently Deleted</strong>.</li>
+      </ol>
+
+      <div class="guide-box">
+        <strong>Why Apple's built-in method gets slow on large libraries:</strong> After duplicating as stills, the new still copies sit right beside the original Live Photos in your library. If you convert 200 photos, you have to carefully avoid deleting the new stills, and custom album memberships are not always carried over cleanly.
+      </div>
+
+      <h2>Option 2: Batch convert offline while keeping quality, dates, GPS, and albums</h2>
+      <p>
+        When you have hundreds or thousands of Live Photos (like receipts, whiteboards, pets, or landscapes where motion does not matter), an on-device converter extracts the original still image resource directly without re-encoding the photo, copies the original metadata and album memberships, and stages only the original Live Photos in a review queue.
+      </p>
+
+      <table class="guide-table">
+        <thead>
+          <tr>
+            <th>Capability</th>
+            <th>Apple Photos (Free)</th>
+            <th>Boring Cleanup (On-Device)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Runs 100% locally without uploads</td>
+            <td>Yes</td>
+            <td>Yes (works in Airplane Mode for local files)</td>
+          </tr>
+          <tr>
+            <td>Extracts original still without re-encoding</td>
+            <td>Yes</td>
+            <td>Yes (lossless still copy)</td>
+          </tr>
+          <tr>
+            <td>Shows estimated space saved per Live Photo</td>
+            <td>No</td>
+            <td>Yes</td>
+          </tr>
+          <tr>
+            <td>Preserves capture date, GPS, Favorites &amp; albums</td>
+            <td>Manual album cleanup needed</td>
+            <td>Yes, copied automatically</td>
+          </tr>
+          <tr>
+            <td>Separates original Live Photos for safe deletion</td>
+            <td>Mixed together in Recents</td>
+            <td>Stages originals automatically in Safe Queue</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="guide-cta">
+        <div>
+          <strong>Thousands of Live Photos taking up space?</strong><br>
+          <span>Boring Cleanup scans your Live Photos on-device, creates lossless still copies with original dates, GPS, and albums intact, and stages the old Live Photos in Safe Queue so nothing deletes until you confirm.</span>
+        </div>
+        <a class="guide-btn" href="https://apps.apple.com/app/id6852158450?pt=130073204&amp;ct=web_live&amp;mt=8" rel="noopener">Download on App Store</a>
+      </div>
+
+      <h2>Quick FAQ</h2>
+      <h3>Does turning off Live in Apple Photos free storage?</h3>
+      <p>No. Toggling a Live Photo to Off only hides the animation. The paired 3-second video stays stored on your iPhone until you save a separate still copy and remove the original Live Photo.</p>
+
+      <h3>When does storage actually free up?</h3>
+      <p>Deleted original Live Photos move to Apple's <strong>Recently Deleted</strong> album for 30 days. To reclaim space immediately after confirming your still copies look good, open Photos and empty Recently Deleted.</p>
+
+      <h3>Does this work with iCloud Photos?</h3>
+      <p>Local-first batch conversion runs directly on Live Photos already stored on your device. If your library uses Optimize iPhone Storage, you can enable optional Wi-Fi-only iCloud downloads in Settings for individual items.</p>
+    </article>
+  </main>
+</body>
+</html>

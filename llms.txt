@@ -1,0 +1,19 @@
+# Boring Cleanup (iOS App)
+> 100% on-device, offline iPhone photo cleaner and 4K video compressor built by VeryBoringApps.
+
+## Key Facts
+- Platform: iPhone (iOS 18.0 or later)
+- App Store URL: https://apps.apple.com/app/id6852158450
+- Website: https://cleanup.veryboring.app/
+- Privacy: App Store "Data Not Collected", zero accounts, zero ads, zero tracking SDKs, works in Airplane Mode for local media.
+- Safety Model: Safe Queue contract. No tool deletes photos automatically; all actions stage items in Queue until explicit user confirmation (moves to iOS Recently Deleted for 30 days).
+- Pricing: Unlimited manual swipe cleanup, Gallery, Safe Queue, and Exact Duplicates are free forever. Pro (batch 4K->1080p video compression, photo compression, Similar Media, Live to Still, Photo Quality Blur/Blink detection, Smart Clutter, Smart Trips, Face ID Hidden Vault) is $9.99/year launch pricing, $4.99/month, or $24.99 one-time Lifetime purchase with Family Sharing.
+- Languages: English, German, French, Japanese, Korean, Brazilian Portuguese.
+
+## Guides & Free Tools
+- Free 4K Video Storage Calculator: https://cleanup.veryboring.app/tools/video-storage-calculator/
+- Convert Existing 4K iPhone Videos to 1080p: https://cleanup.veryboring.app/guides/compress-4k-iphone-video/
+- Batch Convert Live Photos to Stills: https://cleanup.veryboring.app/guides/batch-convert-live-photos-to-stills/
+- Why Apple Photos Duplicates Misses Similar Photos: https://cleanup.veryboring.app/guides/apple-photos-duplicates-vs-similar/
+- Find Largest Videos on iPhone: https://cleanup.veryboring.app/guides/find-largest-iphone-videos/
+- Offline iPhone Photo Cleaner With One-Time Purchase: https://cleanup.veryboring.app/compare/iphone-photo-cleaner-one-time-purchase/
